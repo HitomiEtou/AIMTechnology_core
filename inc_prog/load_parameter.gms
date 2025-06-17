@@ -30,6 +30,7 @@ $eval prev_year %calc_year%-%T_INT%
 $gdxin '%outputdir%/gams_output/gdx_primary/%scen_name%/%prev_year%.gdx'
 $load sc_load=sc,emax_ex_load=emax_ex,emax_ex_y_load=emax_ex_y
 $load ve_p=ve_l,vq_p=vq_l,vs_p=vs_l,vx_p=vx_l,vr_p=vr_l,vserv_p=vserv_l,res_occ_p=res_occ_l,res_end_p=res_end_l,res_serv_p=res_serv_l,dvpg_p=dvpg_l
+$load an_p=a,phi_p=phi
 $gdxin
 ;
 $endif.load_prevyr

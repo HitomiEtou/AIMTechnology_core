@@ -105,6 +105,9 @@ Parameters
     dvpg_p(R,I,L,J,dummy2)
 
     ind_t(MQ,*,H)       'indicators not used for calculation'
+
+    an_p(R,I,L,J)
+    phi_p(R,I,L,J)
 ;
 Scalar
     year_inf            'year of infeasibility'
