@@ -108,6 +108,8 @@ Parameters
 
     an_p(R,I,L,J)
     phi_p(R,I,L,J)
+    tumx_p(R,I,L) 
+
 ;
 Scalar
     year_inf            'year of infeasibility'
