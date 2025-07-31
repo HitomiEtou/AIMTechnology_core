@@ -225,9 +225,8 @@ emax(ME,MK)$(K_EXRES(MK) and %calc_year% eq %start_year%)       =emax_t(ME,MK,'%
 emax_ex(ME,MK)$(K_EXRES(MK) and %calc_year% gt %start_year%)    =emax_ex_load(ME,MK);
 emax(ME,MK)$(K_EXRES(MK) and %calc_year% gt %start_year%)       =emax_ex_y_load(ME,MK);
 
-$if %techshare_con%==on  $ife not %calc_year%==%start_year% $include '%prog_dir%/inc_prog/con_tech_share.gms';
-$if %ccsgrow_con%==on $include '%prog_dir%/inc_prog/con_ccs_growth.gms';
-$if %ccsgrow_con_ccs%==on $include '%prog_dir%/inc_prog/con_ccs_growth_C.gms';
+$if not %techshare_con%==off  $ife not %calc_year%==%start_year% $include '%prog_dir%/inc_prog/con_tech_share.gms';
+$if not %ccsgrow_con%==off $ife not %calc_year%==%start_year%  $include '%prog_dir%/inc_prog/con_ccs_growth.gms';
 
 
 * bound settings
